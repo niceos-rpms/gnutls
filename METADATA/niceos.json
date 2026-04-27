@@ -1,0 +1,112 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:gnutls:gnutls:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "ca-certificates",
+      "gc-devel",
+      "guile-devel",
+      "libtasn1-devel",
+      "libunistring-devel",
+      "nettle-devel",
+      "openssl-devel"
+    ],
+    "Provides": [
+      "gnutls-c++ = 3.8.11-1",
+      "gnutls-dane = 3.8.11-1",
+      "gnutls-utils = 3.8.11-1"
+    ],
+    "Requires": [
+      "ca-certificates",
+      "gnutls = 3.8.11-1",
+      "libtasn1",
+      "nettle"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/gnutls@3.8.11-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "a391f42acd40abc7226968508623f0f8dc94477f3778c7279267543d15671910",
+  "metadata_format": 2,
+  "package_dir": "gnutls",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/gnutls.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "gnutls-3.8.11.tar.xz",
+        "gost12": "57e74cf69c25b09d06dc56f584b2b4e235ad9ab29f860de7eb41083be2bea5c5",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "gnutls-3.8.11.tar.xz",
+        "remote_url": "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.11.tar.xz",
+        "sha256": "91bd23c4a86ebc6152e81303d20cf6ceaeb97bc8f84266d0faec6e29f17baa20",
+        "size": 6939944,
+        "token": "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.11.tar.xz",
+        "wanted": "gnutls-3.8.11.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.8.11-1",
+    "gost12": "6dd70c09cd62a53d4af16d3931bd653b2923a837a73a18f56963346a0c432103",
+    "license": "LGPL-2.1-or-later AND GPL-3.0-or-later",
+    "name_tag": "gnutls",
+    "preprocessed_sha256": "679b550e504826dc282210253b06eecf731f253c809f366c2f576c4cfa91c27c",
+    "release": "1",
+    "sha256": "74e5a392f02618b800d766bbc2a8995c6095a87c7c4a3edbe93616beec9f572c",
+    "summary": "GnuTLS library for secure network connections",
+    "url": "https://www.gnutls.org",
+    "version": "3.8.11"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.gnupg.org",
+      "www.gnutls.org"
+    ]
+  }
+}

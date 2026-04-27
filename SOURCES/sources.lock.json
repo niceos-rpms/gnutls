@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "gnutls-3.8.11.tar.xz",
+      "gost12": "57e74cf69c25b09d06dc56f584b2b4e235ad9ab29f860de7eb41083be2bea5c5",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gnutls-3.8.11.tar.xz",
+      "remote_url": "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.11.tar.xz",
+      "sha256": "91bd23c4a86ebc6152e81303d20cf6ceaeb97bc8f84266d0faec6e29f17baa20",
+      "size": 6939944,
+      "token": "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.11.tar.xz",
+      "wanted": "gnutls-3.8.11.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gnutls",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.8.11-1",
+    "name": "gnutls",
+    "release": "1",
+    "version": "3.8.11"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gnutls.spec",
+    "gost12": "6dd70c09cd62a53d4af16d3931bd653b2923a837a73a18f56963346a0c432103",
+    "preprocessed_sha256": "679b550e504826dc282210253b06eecf731f253c809f366c2f576c4cfa91c27c",
+    "sha256": "74e5a392f02618b800d766bbc2a8995c6095a87c7c4a3edbe93616beec9f572c"
+  }
+}

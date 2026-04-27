@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnutls.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "gnutls",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gnutls"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.8.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "74e5a392f02618b800d766bbc2a8995c6095a87c7c4a3edbe93616beec9f572c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a391f42acd40abc7226968508623f0f8dc94477f3778c7279267543d15671910"
+        }
+      ],
+      "purl": "pkg:rpm/gnutls@3.8.11-1",
+      "type": "library",
+      "version": "3.8.11-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "91bd23c4a86ebc6152e81303d20cf6ceaeb97bc8f84266d0faec6e29f17baa20"
+        }
+      ],
+      "name": "gnutls-3.8.11.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.11.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gnutls-3.8.11.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnutls.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "gnutls",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gnutls"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.8.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "74e5a392f02618b800d766bbc2a8995c6095a87c7c4a3edbe93616beec9f572c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a391f42acd40abc7226968508623f0f8dc94477f3778c7279267543d15671910"
+        }
+      ],
+      "purl": "pkg:rpm/gnutls@3.8.11-1",
+      "type": "library",
+      "version": "3.8.11-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
